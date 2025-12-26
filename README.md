@@ -2,6 +2,8 @@ Welcome to your new TanStack app!
 
 # Getting Started
 
+[![Keyway Secrets](https://www.keyway.sh/badge.svg?repo=VictorLegrandet/resume)](https://www.keyway.sh/vaults/VictorLegrandet/resume)
+
 To run this application:
 
 ```bash
